@@ -1,0 +1,14 @@
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.AssemblyInfoInputs.cache
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.AssemblyInfo.cs
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.csproj.CoreCompileInputs.cache
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\bin\Debug\net10.0\persistencia01.exe
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\bin\Debug\net10.0\persistencia01.deps.json
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\bin\Debug\net10.0\persistencia01.runtimeconfig.json
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\bin\Debug\net10.0\persistencia01.dll
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\bin\Debug\net10.0\persistencia01.pdb
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.dll
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\refint\persistencia01.dll
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.pdb
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\persistencia01.genruntimeconfig.cache
+C:\Users\PiñaPipi\Desktop\Taller_seccionB_SebastianPiña\persistencia01\persistencia01\obj\Debug\net10.0\ref\persistencia01.dll
